@@ -1,0 +1,35 @@
+# ==========================================
+# Flight Operations Analytics
+# ==========================================
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Raw API data
+data/bronze/*.json
+
+# Generated Silver data
+data/silver/*.csv
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
