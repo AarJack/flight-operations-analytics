@@ -33,3 +33,8 @@ data/silver/*.csv
 
 # Temporary files
 *.tmp
+# CAA raw Bronze CSV downloads
+data/bronze/**/*.csv
+
+# Generated Silver CSV files in subdirectories
+data/silver/**/*.csv
